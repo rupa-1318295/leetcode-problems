@@ -4,9 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/rupa-1318295/leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rupa-1318295/leetcode-problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rupa-1318295/leetcode-problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/rupa-1318295/leetcode-problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
