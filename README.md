@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rupa-1318295/leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rupa-1318295/leetcode-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Li Chao Tree
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rupa-1318295/leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/rupa-1318295/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
