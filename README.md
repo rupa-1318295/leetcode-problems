@@ -50,4 +50,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rupa-1318295/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rupa-1318295/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rupa-1318295/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rupa-1318295/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
