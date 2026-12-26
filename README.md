@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/rupa-1318295/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/rupa-1318295/leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rupa-1318295/leetcode-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/rupa-1318295/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rupa-1318295/leetcode-problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/rupa-1318295/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -66,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/rupa-1318295/leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/rupa-1318295/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/rupa-1318295/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
