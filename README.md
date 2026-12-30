@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/rupa-1318295/leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/rupa-1318295/leetcode-problems/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rupa-1318295/leetcode-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rupa-1318295/leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/rupa-1318295/leetcode-problems/tree/master/3894-traffic-signal-color) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/rupa-1318295/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/rupa-1318295/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -96,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rupa-1318295/leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rupa-1318295/leetcode-problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
